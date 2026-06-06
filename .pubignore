@@ -1,0 +1,12 @@
+# Local demo app (not part of the published package)
+example_weather/
+
+# Development artifacts
+build/
+.dart_tool/
+.flutter-plugins-dependencies
+.metadata
+/doc/
+
+# Screenshots kept for local docs only
+Screenshot_*.png

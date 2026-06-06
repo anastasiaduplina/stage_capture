@@ -1,0 +1,35 @@
+name: stego_capture
+description: >
+  System screenshot detection, programmatic widget capture, and in-place
+  gallery overwrite. Process screenshots via callback and save the result.
+version: 0.0.1
+homepage: https://github.com/anastasiaduplina/stage_capture
+repository: https://github.com/anastasiaduplina/stage_capture
+issue_tracker: https://github.com/anastasiaduplina/stage_capture/issues
+
+environment:
+  sdk: ^3.5.4
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_screenshot_detect: ^0.1.7
+  gal: ^2.3.0
+  permission_handler: ^11.3.0
+  photo_manager: ^3.5.0
+  screenshot: ^3.0.0
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.stego_capture
+        pluginClass: StegoCapturePlugin
+      ios:
+        pluginClass: StegoCapturePlugin

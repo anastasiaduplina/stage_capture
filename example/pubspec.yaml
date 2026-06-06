@@ -1,0 +1,27 @@
+name: stego_capture_example
+description: Demonstrates the stego_capture package.
+publish_to: 'none'
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  stego_capture:
+    path: ../
+
+  gal: ^2.3.2
+  cupertino_icons: ^1.0.8
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
